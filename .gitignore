@@ -1,0 +1,16 @@
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.env/
+
+# IDE files
+.spyproject/
+.vscode/
+
+# Temporary files
+*.log
+.DS_Store

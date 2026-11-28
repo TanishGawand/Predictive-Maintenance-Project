@@ -11,8 +11,8 @@ import json
 import pandas as pd
 
 from sfs_prepare import SFS_RESULTS_DIR
-from fs import SFS_ORDER_JSON, SFS_PATH_CSV
-from k_selection import K_VALUES
+from sfs_forward_selection import SFS_ORDER_JSON, SFS_PATH_CSV
+from MI_k_selection import K_VALUES
 from svm_classifier import F1_TOLERANCE
 
 SFS_CHOICE_JSON = SFS_RESULTS_DIR / "sfs_step3_chosen_k.json"
