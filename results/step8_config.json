@@ -1,0 +1,36 @@
+{
+  "svm_params": {
+    "kernel": "rbf",
+    "C": 1.0,
+    "gamma": "scale",
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "k_values": [
+    3,
+    5,
+    8,
+    10,
+    12,
+    14
+  ],
+  "f1_tolerance": 0.01,
+  "chosen_k": 14,
+  "chosen_features": [
+    "sensor_11",
+    "sensor_4",
+    "sensor_12",
+    "sensor_7",
+    "sensor_15",
+    "sensor_21",
+    "sensor_20",
+    "sensor_2",
+    "sensor_17",
+    "sensor_3",
+    "sensor_8",
+    "sensor_13",
+    "sensor_14",
+    "sensor_9"
+  ],
+  "selection_data": "validation engines only"
+}

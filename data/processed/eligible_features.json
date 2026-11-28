@@ -1,0 +1,42 @@
+{
+  "eligible_features": [
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_17",
+    "sensor_20",
+    "sensor_21"
+  ],
+  "dropped_features": {
+    "sensor_1": "constant",
+    "sensor_5": "constant",
+    "sensor_6": "near-constant (only 2 distinct values)",
+    "sensor_10": "constant",
+    "sensor_16": "constant",
+    "sensor_18": "constant",
+    "sensor_19": "constant"
+  },
+  "excluded_non_sensor_columns": [
+    "op_setting_1",
+    "op_setting_2",
+    "op_setting_3"
+  ],
+  "id_columns": [
+    "unit_id",
+    "cycle"
+  ],
+  "target_columns": [
+    "rul",
+    "warning"
+  ],
+  "min_unique_values": 3,
+  "dominant_value_share": 0.99
+}

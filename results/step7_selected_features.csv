@@ -1,0 +1,7 @@
+k,lowest_mi_included,selected_features
+3,0.2424,"sensor_11, sensor_4, sensor_12"
+5,0.2226,"sensor_11, sensor_4, sensor_12, sensor_7, sensor_15"
+8,0.1982,"sensor_11, sensor_4, sensor_12, sensor_7, sensor_15, sensor_21, sensor_20, sensor_2"
+10,0.1841,"sensor_11, sensor_4, sensor_12, sensor_7, sensor_15, sensor_21, sensor_20, sensor_2, sensor_17, sensor_3"
+12,0.151,"sensor_11, sensor_4, sensor_12, sensor_7, sensor_15, sensor_21, sensor_20, sensor_2, sensor_17, sensor_3, sensor_8, sensor_13"
+14,0.125,"sensor_11, sensor_4, sensor_12, sensor_7, sensor_15, sensor_21, sensor_20, sensor_2, sensor_17, sensor_3, sensor_8, sensor_13, sensor_14, sensor_9"

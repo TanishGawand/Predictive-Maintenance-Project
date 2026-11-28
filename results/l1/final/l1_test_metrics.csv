@@ -1,0 +1,3 @@
+role,l1_C,n_features,precision,recall,f1,balanced_accuracy,tn,fp,fn,tp,validation_f1,selected_features
+primary (chosen on validation),0.001,10,0.6637554585152838,0.9806451612903225,0.7916666666666666,0.9461205140550351,3176,308,12,608,0.7883,"sensor_2, sensor_4, sensor_7, sensor_9, sensor_11, sensor_12, sensor_15, sensor_17, sensor_20, sensor_21"
+"secondary (best validation F1, descriptive)",0.002,11,0.6601520086862106,0.9806451612903225,0.7890979883192731,0.9454029480389615,3171,313,12,608,0.7908,"sensor_2, sensor_3, sensor_4, sensor_7, sensor_9, sensor_11, sensor_12, sensor_15, sensor_17, sensor_20, sensor_21"

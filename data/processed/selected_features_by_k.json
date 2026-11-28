@@ -1,0 +1,77 @@
+{
+  "k_values": [
+    3,
+    5,
+    8,
+    10,
+    12,
+    14
+  ],
+  "selected_features_by_k": {
+    "3": [
+      "sensor_11",
+      "sensor_4",
+      "sensor_12"
+    ],
+    "5": [
+      "sensor_11",
+      "sensor_4",
+      "sensor_12",
+      "sensor_7",
+      "sensor_15"
+    ],
+    "8": [
+      "sensor_11",
+      "sensor_4",
+      "sensor_12",
+      "sensor_7",
+      "sensor_15",
+      "sensor_21",
+      "sensor_20",
+      "sensor_2"
+    ],
+    "10": [
+      "sensor_11",
+      "sensor_4",
+      "sensor_12",
+      "sensor_7",
+      "sensor_15",
+      "sensor_21",
+      "sensor_20",
+      "sensor_2",
+      "sensor_17",
+      "sensor_3"
+    ],
+    "12": [
+      "sensor_11",
+      "sensor_4",
+      "sensor_12",
+      "sensor_7",
+      "sensor_15",
+      "sensor_21",
+      "sensor_20",
+      "sensor_2",
+      "sensor_17",
+      "sensor_3",
+      "sensor_8",
+      "sensor_13"
+    ],
+    "14": [
+      "sensor_11",
+      "sensor_4",
+      "sensor_12",
+      "sensor_7",
+      "sensor_15",
+      "sensor_21",
+      "sensor_20",
+      "sensor_2",
+      "sensor_17",
+      "sensor_3",
+      "sensor_8",
+      "sensor_13",
+      "sensor_14",
+      "sensor_9"
+    ]
+  },
+  "ranking_source": "MI on training engines only (Step 6)"
+}

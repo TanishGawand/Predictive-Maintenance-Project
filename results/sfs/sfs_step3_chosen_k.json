@@ -1,0 +1,23 @@
+{
+  "k_grid": [
+    3,
+    5,
+    8,
+    10,
+    12,
+    14
+  ],
+  "f1_tolerance": 0.01,
+  "chosen_k": 5,
+  "chosen_features": [
+    "sensor_11",
+    "sensor_9",
+    "sensor_8",
+    "sensor_15",
+    "sensor_12"
+  ],
+  "chosen_validation_f1": 0.7826,
+  "margin_above_cutoff": 0.0002,
+  "sensitivity_full_path_k": 6,
+  "selection_data": "validation engines only"
+}

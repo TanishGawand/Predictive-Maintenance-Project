@@ -1,0 +1,11 @@
+C,n_selected,converged,n_iter,selected_features
+0.0003,2,True,13,"sensor_4, sensor_11"
+0.0005,4,True,14,"sensor_4, sensor_11, sensor_12, sensor_15"
+0.001,10,True,15,"sensor_2, sensor_4, sensor_7, sensor_9, sensor_11, sensor_12, sensor_15, sensor_17, sensor_20, sensor_21"
+0.002,11,True,13,"sensor_2, sensor_3, sensor_4, sensor_7, sensor_9, sensor_11, sensor_12, sensor_15, sensor_17, sensor_20, sensor_21"
+0.003,12,True,14,"sensor_2, sensor_3, sensor_4, sensor_7, sensor_8, sensor_9, sensor_11, sensor_12, sensor_15, sensor_17, sensor_20, sensor_21"
+0.01,14,True,21,"sensor_2, sensor_3, sensor_4, sensor_7, sensor_8, sensor_9, sensor_11, sensor_12, sensor_13, sensor_14, sensor_15, sensor_17, sensor_20, sensor_21"
+0.03,14,True,15,"sensor_2, sensor_3, sensor_4, sensor_7, sensor_8, sensor_9, sensor_11, sensor_12, sensor_13, sensor_14, sensor_15, sensor_17, sensor_20, sensor_21"
+0.1,14,True,17,"sensor_2, sensor_3, sensor_4, sensor_7, sensor_8, sensor_9, sensor_11, sensor_12, sensor_13, sensor_14, sensor_15, sensor_17, sensor_20, sensor_21"
+1.0,14,True,18,"sensor_2, sensor_3, sensor_4, sensor_7, sensor_8, sensor_9, sensor_11, sensor_12, sensor_13, sensor_14, sensor_15, sensor_17, sensor_20, sensor_21"
+10.0,14,True,16,"sensor_2, sensor_3, sensor_4, sensor_7, sensor_8, sensor_9, sensor_11, sensor_12, sensor_13, sensor_14, sensor_15, sensor_17, sensor_20, sensor_21"

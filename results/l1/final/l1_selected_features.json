@@ -1,0 +1,18 @@
+{
+  "chosen_c": 0.001,
+  "selected_feature_count": 10,
+  "selected_features": [
+    "sensor_2",
+    "sensor_4",
+    "sensor_7",
+    "sensor_9",
+    "sensor_11",
+    "sensor_12",
+    "sensor_15",
+    "sensor_17",
+    "sensor_20",
+    "sensor_21"
+  ],
+  "validation_f1": 0.7883,
+  "margin_above_cutoff": 0.0074
+}

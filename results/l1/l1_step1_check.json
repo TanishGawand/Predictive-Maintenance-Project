@@ -1,0 +1,42 @@
+{
+  "eligible_features": [
+    "sensor_2",
+    "sensor_3",
+    "sensor_4",
+    "sensor_7",
+    "sensor_8",
+    "sensor_9",
+    "sensor_11",
+    "sensor_12",
+    "sensor_13",
+    "sensor_14",
+    "sensor_15",
+    "sensor_17",
+    "sensor_20",
+    "sensor_21"
+  ],
+  "train_rows": 12310,
+  "val_rows": 4217,
+  "split_seed": 42,
+  "svm_params": {
+    "kernel": "rbf",
+    "C": 1.0,
+    "gamma": "scale",
+    "class_weight": "balanced",
+    "random_state": 42
+  },
+  "l1_params": {
+    "penalty": "l1",
+    "solver": "liblinear",
+    "class_weight": "balanced",
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "c_grid": [
+    0.01,
+    0.1,
+    1,
+    10
+  ],
+  "test_partition_opened": false
+}

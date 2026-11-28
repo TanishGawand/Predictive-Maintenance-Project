@@ -1,0 +1,42 @@
+{
+  "chosen_k": 5,
+  "chosen_features": [
+    "sensor_11",
+    "sensor_9",
+    "sensor_8",
+    "sensor_15",
+    "sensor_12"
+  ],
+  "selection_order": [
+    "sensor_11",
+    "sensor_9",
+    "sensor_8",
+    "sensor_15",
+    "sensor_12",
+    "sensor_13",
+    "sensor_21",
+    "sensor_3",
+    "sensor_14",
+    "sensor_20",
+    "sensor_2",
+    "sensor_4",
+    "sensor_7",
+    "sensor_17"
+  ],
+  "validation_f1_by_step": [
+    0.7071,
+    0.7463,
+    0.7699,
+    0.7797,
+    0.7826,
+    0.7852,
+    0.7936,
+    0.7897,
+    0.7923,
+    0.7924,
+    0.7913,
+    0.7908,
+    0.7887,
+    0.7871
+  ]
+}

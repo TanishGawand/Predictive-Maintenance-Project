@@ -1,0 +1,21 @@
+{
+  "ranked_features": [
+    "sensor_11",
+    "sensor_4",
+    "sensor_12",
+    "sensor_7",
+    "sensor_15",
+    "sensor_21",
+    "sensor_20",
+    "sensor_2",
+    "sensor_17",
+    "sensor_3",
+    "sensor_8",
+    "sensor_13",
+    "sensor_14",
+    "sensor_9"
+  ],
+  "random_seed": 42,
+  "n_neighbors": 3,
+  "fitted_on": "training engines only"
+}
